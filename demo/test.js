@@ -1,0 +1,1 @@
+var fullname = "Vũ A";
